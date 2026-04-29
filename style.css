@@ -1,0 +1,47 @@
+body{
+   background-color: darkcyan;
+   text-align: center;
+}
+
+p{
+
+}
+
+h3{
+   color: magenta;
+}
+
+h2{
+   color: lightcoral rgb(35, 202, 99);
+}
+
+ul{
+   color: gold;
+}
+
+img{
+    width: 150px;
+    height: 150px; 
+}
+
+li{
+   transition: 0.3;
+}
+
+li:hover{
+   color: blueviolet;
+   font-size: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
